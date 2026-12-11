@@ -1,7 +1,7 @@
 # License, copyright, and disclaimer
 
-Ruled by Richard, December 11, 2026: MIT license. Name on it is
-Gildarah, not Richard's personal name.
+Ruled December 11, 2026: MIT license. Name on it is
+Gildarah.
 
 ## License: MIT
 Use, copy, change, even sell, keep the copyright notice.
